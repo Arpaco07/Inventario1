@@ -541,7 +541,7 @@ letter-spacing:.4px;text-transform:uppercase}
 /* La version que esta corriendo, visible en la pantalla. Se sube a mano en
    cada publicacion. Sirve para contestar en un segundo una pregunta que el
    1 nov costo media hora: "esto que estas viendo, ¿es lo nuevo o lo viejo?" */
-const VERSION_APP = 'v25';
+const VERSION_APP = 'v26';
 
 const SUPA_URL  = 'https://nkpzjnfazuqlbvctyqzg.supabase.co';
 // v25 (27 nov 2026): la llave publica NUEVA. La vieja (anon JWT) se apaga
@@ -564,6 +564,9 @@ let auditoriaId = null, auditoriaUbi = null;
    Lista corta y en el orden en que Chencho recorre la cocina:
    carnes, verduras, barra fria, insumos varios. Arturo, 31 oct.     */
 let cocConteo = null;   // id de la auditoria abierta en COCINA
+/* v26 (2 dic 2026): esta linea se borro por error el 1 nov (commit 8f89223).
+   Sin ella, al entrar a Cocina salia "cocVista is not defined". */
+let cocVista  = 'capturar';  // 'capturar' | 'historial'
 let cocLista  = [];     // los renglones que toca contar
 let cocModo   = 'SEMANAL';   // siempre la lista completa (Arturo, 1 nov)
 let cocHechos = {};     // insumo_id -> true cuando ya se guardo

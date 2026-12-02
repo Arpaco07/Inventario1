@@ -13,7 +13,7 @@
 // renglon por renglon. Si la senal se cae a medias, lo ya capturado esta a
 // salvo en la base y solo se pierde el renglon que estaba escribiendo.
 
-const CACHE = 'pares-inv-v4';
+const CACHE = 'pares-inv-v5';
 const SHELL = [
   './',
   './index.html',
